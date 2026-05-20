@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio | Secfolio</title>
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="scan-line" aria-hidden="true"></div>
+      <header class="system-banner">
+        <span>[ PORTFOLIO ]</span>
+        <span>Visual evidence vault</span>
+        <span>ACCESS: <b>GRANTED</b></span>
+      </header>
+      <nav class="nav">
+        <a class="logo" href="index.html"><span class="logo-main">SEC/FOLIO</span><span class="logo-sub">portfolio vault</span></a>
+        <label class="search-box"><span>&gt;</span><input data-smart-search type="search" placeholder="$ search --evidence --projects..." /></label>
+        <a class="nav-cta" href="editor.html">Editar CV</a>
+      </nav>
+
+      <main>
+        <section class="page-title panel">
+          <p class="prompt">root@secfolio:~$ open ./portfolio</p>
+          <h1>Portafolio de evidencias</h1>
+          <p>Casos demostrables, capturas, reportes, tableros y entregables tecnicos para mostrar impacto profesional.</p>
+        </section>
+
+        <section class="portfolio-grid" data-portfolio></section>
+      </main>
+    </div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

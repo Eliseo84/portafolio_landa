@@ -1,0 +1,100 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CV interactivo y portafolio integrado para especialista en ciberseguridad." />
+    <title>Secfolio | Cybersecurity CV</title>
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="scan-line" aria-hidden="true"></div>
+      <header class="system-banner">
+        <span>[ SEC/FOLIO ]</span>
+        <span>Cyberpunk Neon Dark</span>
+        <span>SYS_STATUS: <b>ONLINE</b></span>
+      </header>
+
+      <nav class="nav">
+        <a class="logo" href="index.html" aria-label="Inicio Secfolio">
+          <span class="logo-main">SEC/FOLIO</span>
+          <span class="logo-sub">v3.0 secure cv</span>
+        </a>
+        <label class="search-box">
+          <span>&gt;</span>
+          <input data-smart-search type="search" placeholder="$ search --profile --all..." />
+        </label>
+        <a class="nav-cta" href="portfolio.html">Portfolio</a>
+      </nav>
+
+      <main>
+        <section class="hero-grid">
+          <div class="hero-copy panel">
+            <p class="prompt">root@secfolio:~$ whoami</p>
+            <h1><span data-profile="name">Eliseo Landa</span><em data-profile="role">Cybersecurity Specialist</em></h1>
+            <p data-profile="bio">
+              Especialista en ciberseguridad ofensiva y defensiva, threat hunting,
+              arquitecturas Zero Trust y respuesta a incidentes en LATAM.
+            </p>
+            <div class="chip-row" data-certifications></div>
+            <div class="hero-actions">
+              <a class="button primary" href="portfolio.html">Ver evidencias</a>
+              <a class="button ghost" href="editor.html">Editar CV</a>
+            </div>
+          </div>
+
+          <aside class="stats-stack panel">
+            <article><strong data-stat="projects">34</strong><span>Proyectos</span></article>
+            <article><strong data-stat="certifications">12</strong><span>Certs</span></article>
+            <article><strong data-stat="evidence">18</strong><span>Evidencias</span></article>
+          </aside>
+        </section>
+
+        <section class="grid-two">
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Proyectos por categoria</h2>
+              <span data-total-projects>34 total</span>
+            </div>
+            <div class="bars" data-category-bars></div>
+            <div class="module-footer">
+              <a href="dashboard.html">Abrir dashboard completo</a>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Threat feed / Noticias</h2>
+              <span><i class="pulse"></i>Live</span>
+            </div>
+            <div class="news-list" data-news-feed></div>
+            <div class="module-footer">
+              <a href="news.html">Ver feed completo</a>
+            </div>
+          </article>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Accesos editables del CV</h2>
+            <span>Control center</span>
+          </div>
+          <div class="quick-grid">
+            <a href="editor.html#personal">Datos personales</a>
+            <a href="editor.html#academic">Academia</a>
+            <a href="editor.html#experience">Experiencia</a>
+            <a href="editor.html#skills">Habilidades</a>
+            <a href="editor.html#companies">Empresas</a>
+            <a href="editor.html#courses">Cursos</a>
+            <a href="editor.html#certifications">Certificaciones</a>
+            <a href="portfolio.html">Evidencias</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

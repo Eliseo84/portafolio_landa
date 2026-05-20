@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noticias | Secfolio</title>
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="scan-line" aria-hidden="true"></div>
+      <header class="system-banner">
+        <span>[ THREAT FEED ]</span>
+        <span>Cybersecurity news stream</span>
+        <span>MODE: <b>LIVE DEMO</b></span>
+      </header>
+      <nav class="nav">
+        <a class="logo" href="index.html"><span class="logo-main">SEC/FOLIO</span><span class="logo-sub">threat feed</span></a>
+        <label class="search-box"><span>&gt;</span><input data-smart-search type="search" placeholder="$ search --cve --intel..." /></label>
+        <a class="nav-cta" href="portfolio.html">Portfolio</a>
+      </nav>
+
+      <main>
+        <section class="page-title panel">
+          <p class="prompt">root@secfolio:~$ tail -f threat-feed.log</p>
+          <h1>Noticias de ciberseguridad</h1>
+          <p>Feed simulado en tiempo real para conectar el CV con contexto actual de amenazas.</p>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Live feed</h2>
+            <span><i class="pulse"></i>Actualizacion automatica</span>
+          </div>
+          <div class="news-list large" data-news-feed></div>
+        </section>
+      </main>
+    </div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

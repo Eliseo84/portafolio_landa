@@ -1,0 +1,85 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editor CV | Secfolio</title>
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="scan-line" aria-hidden="true"></div>
+      <header class="system-banner">
+        <span>[ EDITOR ]</span>
+        <span>Personal data console</span>
+        <span>SAVE_MODE: <b>LOCAL</b></span>
+      </header>
+      <nav class="nav">
+        <a class="logo" href="index.html"><span class="logo-main">SEC/FOLIO</span><span class="logo-sub">cv editor</span></a>
+        <label class="search-box"><span>&gt;</span><input data-smart-search type="search" placeholder="$ search --editable-sections..." /></label>
+        <a class="nav-cta" href="portfolio.html">Portfolio</a>
+      </nav>
+
+      <main>
+        <section class="page-title panel">
+          <p class="prompt">root@secfolio:~$ edit profile.json</p>
+          <h1>Editor del CV interactivo</h1>
+          <p>Actualiza datos personales, experiencia, habilidades, empresas, cursos, certificaciones y evidencias. Los cambios se guardan en este navegador.</p>
+        </section>
+
+        <form class="editor-layout" data-editor-form>
+          <section class="panel editor-section" id="personal">
+            <div class="panel-head"><h2>Datos personales</h2><span>Identity</span></div>
+            <label>Nombre completo<input name="name" type="text" /></label>
+            <label>Rol profesional<input name="role" type="text" /></label>
+            <label>Ubicacion<input name="location" type="text" /></label>
+            <label>Correo<input name="email" type="email" /></label>
+            <label>Resumen profesional<textarea name="bio" rows="5"></textarea></label>
+          </section>
+
+          <section class="panel editor-section" id="experience">
+            <div class="panel-head"><h2>Experiencia laboral</h2><span>Experience</span></div>
+            <label>Experiencia principal<textarea name="experience" rows="7"></textarea></label>
+          </section>
+
+          <section class="panel editor-section" id="academic">
+            <div class="panel-head"><h2>Formacion academica</h2><span>Academic</span></div>
+            <label>Estudios<textarea name="academic" rows="6"></textarea></label>
+          </section>
+
+          <section class="panel editor-section" id="skills">
+            <div class="panel-head"><h2>Habilidades</h2><span>Hard + soft skills</span></div>
+            <label>Habilidades duras<textarea name="hardSkills" rows="5"></textarea></label>
+            <label>Habilidades blandas<textarea name="softSkills" rows="5"></textarea></label>
+          </section>
+
+          <section class="panel editor-section" id="companies">
+            <div class="panel-head"><h2>Empresas</h2><span>Companies</span></div>
+            <label>Empresas / clientes<textarea name="companies" rows="5"></textarea></label>
+          </section>
+
+          <section class="panel editor-section" id="courses">
+            <div class="panel-head"><h2>Cursos</h2><span>Courses</span></div>
+            <label>Cursos relevantes<textarea name="courses" rows="5"></textarea></label>
+          </section>
+
+          <section class="panel editor-section" id="certifications">
+            <div class="panel-head"><h2>Certificaciones</h2><span>Certs</span></div>
+            <label>Certificaciones separadas por coma<input name="certifications" type="text" /></label>
+          </section>
+
+          <section class="panel editor-section">
+            <div class="panel-head"><h2>Acciones</h2><span>Commit local</span></div>
+            <div class="editor-actions">
+              <button class="button primary" type="submit">Guardar cambios</button>
+              <button class="button ghost" data-reset-profile type="button">Restaurar demo</button>
+            </div>
+            <p class="save-status" data-save-status>Esperando cambios.</p>
+          </section>
+        </form>
+      </main>
+    </div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

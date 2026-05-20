@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Secfolio</title>
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="scan-line" aria-hidden="true"></div>
+      <header class="system-banner">
+        <span>[ DASHBOARD ]</span>
+        <span>Projects intelligence</span>
+        <span>DATA: <b>SYNCED</b></span>
+      </header>
+      <nav class="nav">
+        <a class="logo" href="index.html"><span class="logo-main">SEC/FOLIO</span><span class="logo-sub">metrics core</span></a>
+        <label class="search-box"><span>&gt;</span><input data-smart-search type="search" placeholder="$ search --metrics --skills..." /></label>
+        <a class="nav-cta" href="portfolio.html">Portfolio</a>
+      </nav>
+
+      <main>
+        <section class="page-title panel">
+          <p class="prompt">root@secfolio:~$ run dashboard.scan</p>
+          <h1>Dashboard de ciberseguridad</h1>
+          <p>Lectura rapida de proyectos por tecnologia, categoria, seniority y evidencia disponible.</p>
+        </section>
+
+        <section class="dashboard-layout">
+          <article class="panel">
+            <div class="panel-head"><h2>Proyectos por tecnologia</h2><span>Tech stack</span></div>
+            <div class="bars" data-tech-bars></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><h2>Proyectos por categoria</h2><span>Categories</span></div>
+            <div class="bars" data-category-bars></div>
+          </article>
+          <article class="panel wide">
+            <div class="panel-head"><h2>Mapa de habilidades</h2><span>Skill matrix</span></div>
+            <div class="skill-matrix" data-skill-matrix></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+
