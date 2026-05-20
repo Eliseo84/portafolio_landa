@@ -1,0 +1,22 @@
+{
+  "name": "secfolio-cv",
+  "version": "1.0.0",
+  "description": "CV interactivo y portafolio cyberpunk para especialista en ciberseguridad.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node scripts/check-files.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cv",
+    "portfolio",
+    "cybersecurity",
+    "railway"
+  ],
+  "author": "",
+  "license": "MIT"
+}
